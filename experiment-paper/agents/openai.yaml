@@ -1,0 +1,4 @@
+interface:
+  display_name: "实验型课程论文"
+  short_description: "复现实验并生成期刊式 Word 论文，核验图表、公式与上标交叉引用"
+  default_prompt: "使用 $experiment-paper 按课程要求与样例完成实验型小论文，实测结果并检查 Word 排版和交叉引用。"
